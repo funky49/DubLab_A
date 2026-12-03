@@ -1,10 +1,11 @@
-const CACHE_NAME = 'dublab-cache-v1';
+const CACHE_NAME = 'dublab-cache-v2';
+const BASE = self.registration.scope;
 const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/icons/dublab-icon.svg',
-  '/docs/breadboard-curriculum.md'
+  BASE,
+  `${BASE}index.html`,
+  `${BASE}manifest.webmanifest`,
+  `${BASE}icons/dublab-icon.svg`,
+  `${BASE}docs/breadboard-curriculum.md`,
 ];
 
 self.addEventListener('install', (event) => {
