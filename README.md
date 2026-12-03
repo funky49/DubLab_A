@@ -10,6 +10,12 @@ Offline-capable Vite + TypeScript PWA dub siren teaching instrument for electron
 - **LED + series resistor**: `I = (5 V − Vf) / R`, default `470 Ω` (~`6.4 mA` with `Vf = 2.0 V`); options `100 Ω`, `330 Ω`, `470 Ω`, `1 kΩ`. Omitting the resistor burns the LED.
 - **PT2399 echo**: runs directly on the same `+5 V` rail (locked upgrade stub in Tier 4).
 
+## Live demo
+
+**GitHub Pages:** https://funky49.github.io/DubLab_A/
+
+(Published from `main` via GitHub Actions after each push.)
+
 ## Run locally
 
 ```bash
@@ -23,6 +29,8 @@ Or build and preview:
 npm run build
 npm run preview
 ```
+
+Production builds for GitHub Pages use `GITHUB_PAGES=true` so Vite `base` is `/DubLab_A/`. Local `npm run build` / `npm run preview` keep `base` at `/`.
 
 Verify headless Pixel viewport (412×915, DPR 2.625):
 

@@ -13,7 +13,7 @@ export const CurriculumView: React.FC = () => {
         <span className="panel-title">Breadboard Curriculum (+5V)</span>
         <a
           className="panel-link"
-          href="/docs/breadboard-curriculum.md"
+          href={`${import.meta.env.BASE_URL}docs/breadboard-curriculum.md`}
           target="_blank"
           rel="noreferrer"
         >
