@@ -2,6 +2,8 @@
 
 Offline-capable Vite + TypeScript PWA dub siren teaching instrument for electronics students, modeling an **NJD-style dual NE555/TLC555 + PT2399** topology on a **+5 V power rail**, inspired by the BeniDub DS01e UX.
 
+Docs: [PROJECT_PLAN.md](./PROJECT_PLAN.md) · [ARCHITECTURE.md](./ARCHITECTURE.md)
+
 ## Power rail (+5 V)
 
 - **Supply**: USB 5 V, 3×AA (4.5 V), or regulated 5 V. CMOS **TLC555/LMC555** is ideal; bipolar NE555 also works (~3.3 V output).
